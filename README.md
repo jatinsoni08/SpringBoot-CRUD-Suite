@@ -16,6 +16,7 @@ SPRINGBOOT-SUITE/
 │   └── CustomerManagementSystem_05/   → DB: Customer_springdb        | Port: 8989
 │
 └── SpringBoot-FullStack-Projects/
+    ├── BookManagementSystem/          → DB: bookmanagement_springdb  | Port: 8080
     └── CustomerManagementSystem/      → DB: customer_springdb        | Port: 8989
 ```
 
@@ -84,7 +85,8 @@ HTTP Request
 
 | #   | Project                                                                              | Key Features                                                       | Port     |
 | --- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------ | -------- |
-| 01  | [CustomerManagementSystem](./SpringBoot-FullStack-Projects/CustomerManagementSystem) | OAuth2, Role Based Access, Thymeleaf UI, Email, Exception Handling | **8989** |
+| 01  | [BookManagementSystem](./SpringBoot-FullStack-Projects/BookManagementSystem)         | OAuth2, Role Based Access, Thymeleaf UI, Exception Handling        | **8080** |
+| 02  | [CustomerManagementSystem](./SpringBoot-FullStack-Projects/CustomerManagementSystem) | OAuth2, Role Based Access, Thymeleaf UI, Email, Exception Handling | **8989** |
 
 ---
 
@@ -120,10 +122,7 @@ spring.jpa.properties.hibernate.format_sql=true
 
 ```bash
 # 1. Clone the repository
-
 git clone https://github.com/jatinsoni08/SpringBoot-Suite.git
-
-git clone https://github.com/jatinsoni08/SPRINGBOOT-SUITE.git
 
 # 2. Navigate into a project
 cd SpringBoot-CRUD-Projects/StudentManagementSystem_01
